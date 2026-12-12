@@ -1658,8 +1658,8 @@
         "runsettimebetweenearthquakesdsc": "Zmienia średni czas między trzęsieniami ziemi",
         "runsettemperatureoffset": "Zmiany temperatury otoczenia",
         "runsettemperatureoffsetdsc": "O ile cieplejsza/zimniejsza ma być średnio temperatura",
-		"runsetallowlayerendmovement": "Poruszanie się na końcu warstwy",
-        "runsetallowlayerendmovementdsc": "Wpływa na to czy będziesz mógł w pełni się poruszać i skakać na samym końcu warstwy. Domyślnie jest to wyłączone, ponieważ możliwość wzięcia wszystkich zdobyczy oraz śmieci które się gromadzą na samym dole warstwy jest niezbalansowane.",
+        "runsetallowlayerendmovement": "Allow movement at layer end",
+        "runsetallowlayerendmovementdsc": "If true, you will be allowed full movement when reaching the bottom of a layer. This is recommended to keep off, because being able to grab all the loot that collects at the bottom is unbalanced.",
         "runsetlockpickprecision": "Łagodność wytrychów",
         "runsetlockpickprecisiondsc": "Zmienia jak szeroki jest kąt precyzji podczas otwierania zamków.",
         "runsetambientlight": "Światło otoczenia",
@@ -1749,8 +1749,8 @@
         "gamesetclearerrecipesdsc": "Jeżeli włączone, lista przepisów w menu wytwarzania dostanie bardziej kontrastujące się kolory, ułatwiając odróżnienie przepisów wytwarzalnych od tych nie.",
         "gamesetinventoryuseleniency": "Opóźnienie użycia w ekwipunku",
         "gamesetinventoryuseleniencydsc": "To, ile czasu musi upłynąć od otworzenia ekwipunku zanim można używać przedmiotów. Przy niższych wartościach użyć ich można szybciej.",
-		"gamesetautocolorfavourite": "Auto-pokoloruj ulubione przedmioty",
-        "gamesetautocolorfavouritedsc": "Wpływa na to, czy ulubione przedmioty będą od razu pokolorowane na żółto, podobnie jak to było domyślnie w wersji Demo gry.",
+        "gamesetautocolorfavourite": "Auto-color favourited items",
+        "gamesetautocolorfavouritedsc": "If enabled, favourited items will automatically be colored yellow, similar to how the demo functions.",
         "gamesetskipintro": "Pomiń intro",
         "gamesetskipintrodsc": "Bo widziałeś już intro o jeden raz za dużo...",
         "gamesetrpc": "Integracja z discordem",
@@ -4207,6 +4207,9 @@
 			"wwmrwrongway": [
                 "To chyba nie tędy jest właściwa droga... Powinienem się udać w stronę źródła tych dziwnych pulsów..."
             ],
+            "wwmrwrongway": [
+                "I don't think this is the right way... I should go towards the source of those weird pulses..."
+            ],
             "endlessloop0": [
                 "...Cc-C...co..? Co? Czemu? Co się... Czemu jestem tutaj spowrotem..? Hnn... Co się stało..."
             ],
@@ -5083,8 +5086,8 @@
             "cargoimpale3": [
                 "Hh. Focus. Very well. It is only logical that this was an intended part of the plan. I shall proceed into this drill pod and head upwards."
             ],
-			"wwmrwrongway": [
-                "Idę w złą stronę. Muszę się udać w stronę źródła tych pulsów."
+            "wwmrwrongway": [
+                "I must be going the wrong way. I must head towards the source of the pulses."
             ],
             "endlessloop0": [
                 "...Hm. Hhm... Mhhhhmmmhh... Hhhhhmmm... O-okay. Not... N-not. What I. Was e-expecting. I must have done something wrong. I s-shall return and try once again."
@@ -5128,7 +5131,7 @@
             "labcommentcalm": [
                 "They will...pay...",
                 "No more games.",
-                "Go hell with everyone involved...",
+                "To hell with everyone involved...",
                 "..Grrhh...",
                 "(I'm taking my freedom.)",
                 "They all deserve this.",
@@ -5927,8 +5930,8 @@
             "cargoimpale3": [
                 "Hhr...n..mmm...du-ne can lea-ve..."
             ],
-			"wwmrwrongway": [
-                "Diu-nek... Głu-pi. Nie-e tę-dy."
+            "wwmrwrongway": [
+                "Du-ne... Stu-pid. No wa-y."
             ],
             "endlessloop0": [
                 "...Mmmrrnnngghh... Ngghh......a-gain?"
@@ -6206,82 +6209,82 @@
     "notes": [
         [
             {
-                "Item1": "to wszystko jest tak przerażające. tak dużo ciał... boję się. dlaczego nas tyle wysłali? nie mam pojęcia. nie mam zielonego pojęcia. ogłuszyli mnie jakąś strzałką wepchnęli mnie do kapsuły i wysłali tu. nienawidzę tej planety.",
+                "Item1": "To jest przerażające. Tutaj jest tyle trupów... boję się. Dlaczego tak wielu z nas tu wsyłano? Nie rozumiem tego. Naprawdę tego nie rozumiem. Po prostu mnie wyrzucili grożąc jakimś ostrzem i wepchnęli mnie do tej kapsuły by wysłać mnie tu. Nienawidzę tej planety.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "Podpytałem się innych naszej umiejętności zobaczenia naszego stanu fizycznego w naszych umysłach i wygląda na to że jest to coś co dzielimy tu prawie wszyscy. Całkiem to interesujące - nie jest to coś co byliśmy w stanie robić w domu. Czyżbyśmy mieli coś wszczepionego w nas? Nie widoczne u nas żadne modyfikacje. Zanotowałem też że niektórzy nie dzielą z nami tego doświadczenia, najwyraźniej nie posiadając czegokolwiek co nam to umożliwia",
+                "Item1": "Przepytywałem innych na temat umiejętności widzenia naszego statusu w głowie i okazuje się, że praktycznie wszyscy mają coś takiego tutaj. Naprawdę interesujące - nie jest to coś, co było możliwe w naszych domach. Być może wsadzili nam jakieś implanty? Nie ma żadnych widocznych przyrządów na kimkolwiek tutaj. Udało mi się także ustalić, że nie wiele osób tutaj ma takie umiejętności, najwyraźniej nie posiadając tego co nam to umożliwia. Dziwne",
                 "Item2": "Sprites/noteDrawings/puppet",
                 "Item3": "milky"
             },
             {
-                "Item1": "ciągle tracę na wadze. muszę więcej jeść aby być w formie. całe ta bieganina sprawia że naprawdę szybko spalam kalorie. chyba muszę być syty częściej",
+                "Item1": "Cały czas tracę wagę. Muszę jeść więcej żeby zostać w formie. Całe to bieganie w kółko spala szybko kalorie. Najwyraźniej muszę być nasycony częściej.",
                 "Item2": "Sprites/noteDrawings/underweight",
                 "Item3": "experiment"
             },
             {
-                "Item1": "to wszystko jest okropne. takie cholernie okropne. nie daję już rady. to jest misja samobójcza. porzućcie wszelką nadzieję. to wszystko nie ma sensu",
+                "Item1": "To jest okrope. To jest kurwa okropne. Nie mam ochoty kontynuować. To jest wyrok śmierci. Opuść wszystkie nadzieje. To nie ma sensu",
                 "Item2": "Sprites/noteDrawings/x",
                 "Item3": "experiment"
             },
             {
-                "Item1": "nie rozumiem dlaczego tu jestem. dlaczego? wiem tylko że mam odzyskać jakiegoś rodzaju baterię czy coś. zakładam że inni mają tą samą misję. nie ma jakiś efektywniejszych sposobów na to? tak logicznie? po co nas tu wysyłać. tęsknię za moimi przyjaciółmi. nie chcę tu umierać.",
+                "Item1": "Nie rozumiem dlaczego tu jesteśmy. Po co? Wiem, że powinienem odzyskać jakąś baterię czy coś. Przypuszczan że inni mają tą samą misję. Nie powinny być łatwiejsze sposoby na odzyskanie tego? Na logikę? Dlaczego wysyłać nas. Tęsknię za moimi znajomymi. Nie chcę umierać",
                 "Item2": "Sprites/noteDrawings/alone",
                 "Item3": "experiment"
             },
             {
-                "Item1": "upadłem. mocno. moja noga jest poharatana. jest naprawdę źle. jakikolwiek ruch to ból. potrzebuję jakiś leków przeciwbólowych.",
+                "Item1": "Spadłem. Mocno. Moja noga jest zniszczona. To jest paskudne. Każda próba ruszenia się jest bolesna. Potrzebuję przeciwbólowych na to.",
                 "Item2": "Sprites/noteDrawings/brokenleg",
                 "Item3": "experiment"
             },
             {
-                "Item1": "podsłyszałem naszych oprawców na nazywaniu nas zmutowanym połączeniem \"człowieka, lisa i szczura\", cokolwiek to znaczy. ile więcej przed nami ukrywają? jeśli chodzi o informacje? ta myśl mnie przeraża. nigdy wcześniej nie zastawiałem się o czymkolwiek poza tym gdzie byłem chowany. a teraz jestem tu. nie mogę ogarnąć tego wszystkiego.\n(Na papierze widnieje autoportret.)",
+                "Item1": "Przesłyszało mi się jak nasi wyżsi nazywają nas zmutowaną fuzją \"człowieka, lisa i szczura\", cokolwiek to oznacza. Jak dużo jest ukrywane przed nami? Pod względem informacji? Sama myśl o tym mnie przeraża. Myślałem o czymś istniejącym poza miejscem naszych wychowań. A teraz jestem tu. Nie mogę znaleźć spokoju przez to. \n(Na kartce jest coś, co wygląda na własnoręcznie narysowany auto portret.)",
                 "Item2": "Sprites/noteDrawings/experiment",
                 "Item3": "experiment"
             },
             {
-                "Item1": "Odkryłem że rysowanie jest całkiem dobrą ucieczką od sytuacji w jakiej się znalazłem. Wygląda na to że wszyscy zmagamy się z naszym stanem psychicznym, na różne sposoby. Dobrze mieć czasem coś do oderwania się od tej trudnej rzeczywistości.",
+                "Item1": "Rysowanie okazało się dość dobrą metodą na odciągnięcie się od mojej obecnej sytuacji. Wydaje się, że wszsycy tutaj mamy problemy z naszymi stanami psychicznymi, w jeden sposób lub inny. Czasami fajnie jest znaleźć odciągnięcie od paskudnej rzeczywistości.",
                 "Item2": "",
                 "Item3": "milky"
             },
             {
-                "Item1": "tych oprawców spotka to na co zasługują.",
+                "Item1": "Ludzie dostaną to, na co zasługują.",
                 "Item2": "",
                 "Item3": "milky"
             },
             {
-                "Item1": "planeta dobra .  jeść dużo dobrego mięsa .  dune szczęśliwy\n(Jesteś w stanie rozpoznać coś co wygląda na niezdarnie wykonany autoportret.)",
+                "Item1": "planeta być fajna . jeść dużo dobry mięso . dune szczęśliwy\n(Jesteś w stanie wypatrzyć coś przypominającego słabo zrobiony swój portret.)",
                 "Item2": "Sprites/noteDrawings/dune",
                 "Item3": "dune"
             },
             {
-                "Item1": "Tutejszy rozkład gatunków wydaje się być bardzo nierównomierny. Eksperymenty są wszędzie, ale wygląda na to że gatunki jakie jak my liczą o wiele mniej. Dziwne... W każdym razie, nie podoba mi się liczba strat. Więcej z nas potrzebuje pomocy.",
+                "Item1": "Ilość dystrybucji naszych gatunków jest strasznie nieproporcjonalna. Eksperymenty są wszędzie, inne gatunki jak nasze są znacznie rzadsze. Dziwne... Tak czy siak nie lubię ilości śmierci tutaj. Więcej z nas powinno dostać pomocy.",
                 "Item2": "Sprites/noteDrawings/milky",
                 "Item3": "milky"
             },
             {
-                "Item1": "Dokonywałem samo-badania po bolesnym incydencie kiedy zauważyłem ciemny, guzkowatą wypustkę na mojej skórze. Wygląda na nieregularną w kształcie, jest też dziwnie wielokolorowa i plamista. Szacuję jej średnicę na około osiem milimetrów. Po dłuższej sprawdzeniu, znalazłem parę więc w różnym miejscach na moim ciele. Korespondowałem z młodszym przyjacielem nie wydawał się mieć żadnych, ale starszy przyjaciel miał o wiele więcej. Czy powinienem śledzić postęp tego potencjalnie złośliwego guza?",
+                "Item1": "Wykonywałem rutynowy test własny kiedy znalazłem ciemny guz na mojej skórze. Wyglądał niesymetrycznie i dziwnie kilkukolorowy. Przypuszczając jego średnica to bylo okolo 8 milimetrów. Później znalazłem więcej takich na moim ciele. Mój młodszh znajomy nie miał żadnych, a starszy o wiele więcej ode mnie. Czy powinienem badać ewolucję tego dziwactwa?",
                 "Item2": "",
                 "Item3": "milky"
             },
             {
-                "Item1": "nie chciałem tego robić. miał zestaw do drenażu opłucnej. jaki miałem wybór? udławić się we własnej krwi? miałem tylko laskę dynamitu... gdybym tylko mógł być w domu, nawet tylko słuchając radia treningowego, czego bym za to nie dał. to nie moja wina. nie moja wina.",
+                "Item1":  "Nie chciałem tego robić. Miał drenaż płucny. Co mogłem zrobić? Utopić się w swojej krwi? Wszystko co miałem to laskę dynamitu... jeśli tylko mógłbym być w domu, nawet tylko słuchanie radia treningowego, oddałbym wszystko. To nie moja wina.. to nie moja wina.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "kocham to miejsce! nadal spotykam nowe stworzenia, są takie urocze! jest tu tyle fajnych rzeczy! nigdy już nie wracam do laboratorium, niech żyje jaskinia!",
+                "Item1": "Kocham to miejsce! Dalej spotykam nowe stworzonka, są takie słodkie! Jest tyle ciekawych miejsc tutaj! Już nigdy nie wrócę do do laboratorium, Niech żyje jaskinia!",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "dune kocha próbować przyjaciel .  wszyscy przyjaciel smakuje inaczej .  przyjaciel ciemne futro jest sztywny .  przyjaciel jasne futro jest ciągnący się .  jak dune ja smakuje ?",
+                "Item1": "dune lubi smak znajomy . znajomi smak różny . znajomy ciemny futro twardy . znajomy jasny futro guma . jak ja dune smakuje?",
                 "Item2": "",
                 "Item3": "dune"
             },
             {
-                "Item1": "uszczęśliwia mnie przytulanie innych... ale niektórzy ocalali odmawiają przytulasom, myślę można ich jakoś udobruchać. spanie obok nich jest o wiele lepsze niż na twardej ziemi samemu.",
+                "Item1": "Przytulanie innych mnie uszczęśliwia... ale niektórzy ocalali odrzucają, ale myślę że dałoby się ich w jakiś sposób zadowolić. Także spanie przy nich jest lepsze niż na zimnej podłodze samemu.",
                 "Item2": "",
                 "Item3": "experiment"
             },
@@ -6291,62 +6294,62 @@
                 "Item3": "milky"
             },
             {
-                "Item1": "znalazłem broń. palną. O kurczę... nie jestem przyzwyczajony do korzystania z niej... powinienem był bardziej uważać podczas sesji szkoleniowych... nie mam zielonego pojęcia jak zostałem to wysłany, będąc tak nieprzygotowanym, zamiast instead of getting culled. i almost shot someone by accident. i shouldve turned on the gun safety... who am i to know. the others tend to really panic when they see you holding a weapon in hand. so maybe it would be best to put it inside of something, so that they dont see it. they think youd shoot them, they dont know your intentions. well, id think the same if someone were to point a gun at me.",
+                "Item1": "Znalazłem takie dziwne... strzelające urządzenie. Przestraszyło całe życie ze mnie... i zniszczyło jakąkolwiek pułapkę która była przede mną. Nie jestem przyzwyczajony do używania tego.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "everyone keeps shooing me from their pods. they remember me... from up there. i shouldn't have acted like that. this is terrible.",
+                "Item1": "Wszyscy cały czas mnie odganiają z ich kapsuł. Oni mnie pamiętają... Z góry. Nie powinienem się tak zachowywać. To jest paskudne.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "dont always trust the barrels of liquid lying around. got my hands on a big minibarrel of what i thought was lemonade, but one bitter sip was enough to tell me that it wasnt. i tried to wash it down with another barrel of water, but the water made me very sick and my hair started falling out",
+                "Item1": "Nigdy nie ufaj tym baniakom z płynami co tu są. Zdobyłem duży mini baniak czegoś co mi przypominało lemoniadę, bardziej gorzki smak wystarczył by przekonać mnie że ją nie było. Starałem się to oczyścić wodą z innej baryłki, ta woda mi zaszkodziła i przez nią moje włosy zaczęły wypadać.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "today i found a few weird metal cans that had the label ripped off. i couldnt tell what it was and the liquid was too thick to pour out, but it is surprisingly filling, i feel like i just had a nice steak... i feel so sleepy. im about to drink the next can, i love these cans!\n(The bottom of the paper looks like something with black chunks in it was forcibly ejected onto it.)",
+                "Item1": "Dziś znalazłem kilka tych dziwnych metalowych puszek które miały zerwane wszystkie oznaczenia. Nie mogłem się domyśleć co to była za substancja i była też zbyt gęsta żeby wylać. Była zaskakująco syta, przeżywam że miałem właśnie dobrego steka... jestem strasznie śpiący. Zaraz wypije kolejną puszkę, kocham je!\n(Z dołu papieru jest przyklejone coś z czarnymi cząsteczkami.)",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "this might be a strange thing to say but I've made my peace with this situation. ive been trying to take care of myself as much as i can and trying to comfort all the others ive met down here. it makes me feel... content? even though I've gotten hurt a lot ive been able to handle it without feeling down.\ni'll try to get as far as i can, and even though i probably wont make it, i know i did my best and helped as many others as i could. that's all any of us can do.\nif you're reading this, don't give up, ok?",
+                "Item1": "Jest to dziwna rzecz do przyznania, ale pogodziłem się z tą sytuacją. Staram się dbać o siebie jak tylko mogę i próbować pomagać tym, których tu spotkałem. Sprawia to, że czuje się... spełniony? Chociaż stało mi się tutaj wiele krzywdy to i tak udało mi się zająć tym bez czucia się źle.\nPostaram się dojść tak daleko jak mogę i choć pewnie mi się nie uda, to wiem że dałem z siebie wszystko i pomogłem każdemu któremu mogłem. To jest wszystko co ktokolwiek z nas może zrobić.\n Jeśli to czytasz, nie poddawaj się, okej?",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "i have been seeing more and more of these broken down drop pods recently, kind of like the ones that they sent us down here with except these ones all exploded somehow <>\ninside the wreckages i usually find some type of gun ammunition along with a gross ball of some sort of meat? \n<>\nit looks awful but it might be edible???\nthat dune person i met earlier told me it was good to eat\ni could try having some of it\n<>\n\nate it and vomited my guts out for twenty minutes straight, worst mistake of my life <>\nfor the love of god, dont eat whatever that is",
+                "Item1": "Widzę coraz więcej tych rozwalonych kapsuł ostatnio, podobne do takich w jakich nas tu wysłali, ale te akurat eksplodowały jakimś cudem. <>\n w środku zazwyczaj znajduję mnóstwo pewnego rodzaju amunicji i ogromne dziwne kule mięsa? \n<>\n wygląda to obrzydliwie ale może jest jadalne??? \n Ten dune powiedział mi ostatnio, że było dobre do zjedzenia\n mógłbym spróbować trochę tego\n<>\n zjadłem i wymiotowałem przez jakieś 20 minut, najgorszy błąd mojego życia. <>\n w imię boga, proszę nie jedz cokolwiek to jest",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "i keep having the same dream. i have huge wings and i can keep flying up and up and up. nothing can stop me. i burst through the ceilings of these caverns and out into the world beyond. it's beautiful out there but i keep flying. i leave everything behind until there's nothing but a huge void. that's when i finally realize. im safe. im free.\n\nevery time i wake up, i cant stop crying. i wish i could keep dreaming forever.\n\n(There is a tear-stained drawing of some very inaccurate wings.)",
+                "Item1": "Cały czas mam ten sam sen. Mam wielkie szkrzydła i lęcę tylko do góry co taz wyżej i wyżej. Nic mnie nie zatrzymuje. Przebijam się przez sufity tych jaskiń, do świata na zewnątrz. Jest tu ślicznie ale dalej lecę. Zostawiam wszystko za sobą, nawet kiedy już podemną nic nie ma, tylko przepaść. Tylko wtedy sobie uświadamiam że. Jestem bezpieczny. Jestem wolny. \n\n Za każdym razem, kiedy się budzę nie mogę przestać płakać. Pragnę bym mógł śnić na zawsze.\n\n (Jest też zapłakany rysunek bardzo nierealnych skrzydeł)",
                 "Item2": "Sprites/noteDrawings/wings",
                 "Item3": "experiment"
             },
             {
-                "Item1": "can the scientists really see me here? they always wanted me to say out loud what i was thinking, but here, im just talking to myself. i suppose i have the freedom to stop, but... it feels therapeutic. if i dont make it, maybe at least these notes will.",
+                "Item1": "Czy naukowcy naprawdę mogą mnie tu widzieć? Zawsze kazali mi mówić wszystko co myślę na głos, ale utaj, Gadam tylko do siebie. Zakładam że mogę teraz przestać, ale ... to mi pomaga. Jeśli mi się nie uda, to może chociaż te notatki.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "i didnt realize how bad it had gotten until i tried to dig again and my claws just... scraped. no bite to them anymore. ive been clawing through rock nonstop without even thinking about it. i felt naked. turns out flesh isnt meant to replace tools.\n<>\ni kept assuming i needed a pickaxe for everything. but i figured out my machete works just fine for the lighter stuff. dirt, plants, sand, it slices right through. saves my hands a lot of pain.\n<>\nfound a bottle labeled keratin booster. figures they planned for our parts to break down. took a sip. after a while the old layers started flaking off like fur. underneath, they felt sharper. stronger. it was weirdly satisfying watching the worn parts peel away. i like how my claws let me grip the walls better\n<>\ni remembered the humans. they had nails on every finger. all of them. no claws at all. it looked so wrong up close. soft. blunt. freaky how they managed anything with hands like that.\n<>\ni used to think that made them weak.\n<>\nnow i wonder if that was the point.",
+                "Item1": "Nie zdałem sobie sprawy jak żle mi się dzieje dopóki nie próbowałem kopać moimi pazurami a one po prostu... odpadły. Żadnego użytku już z nich. Kopałem się przez kamień bez nawet myślenia o tym. Poczułem się nago. Okazuję się, że ciało nie powinno zastępować narzędzi.\n<>\n Zakładam, że potrzebuję kilofa do wszystkiego. Ale zdałem sobie sprawę, że maczeta nada się do słabszych rzeczy. Ziemia, rośliny, piasek, łatwo przecina. Zapobiega to wielu bólu w moich rękach.\n<>\n Znalazłem butelkę nazwaną suplement keratyny. Wydaje się, że przewidzieli nasze ciała zaczną się rozpadać. Wziąłem łyka. Po krótkim czasie stare warstwy zaczęły odpadać jak futro. Pod wydawały się ostrzejsze. Mocniejsze. Było to dziwnie satysfakcjonujące patrząc jak złurzyte części odpadały. Podoba mi się jak mogę teraz lepiej łapać się ścian\n<>\n przypominam sobie ludzi. Mieli paznokcie na każdym palcu. Na każdym. Zero pazurów. Z bliska wyglądało to nieprawidłowo. Delikatne. Tępe. Dziwne jak udało im się cokolwiek z takimi rękoma.\n<>\nMyślałen że to sprawiało ich słabych.\n<>\nZastanawiam się czy to był zamiar.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "I took a bad fall. REAL bad. Right into a hole and couldn't climb or dig out of with my injuries. But I made it out with these bits of scrap metal, and want to let others know this, too. \n\nIts the cavern walls! Nothing I've found- even dynamite -seems to be able to penetrate the outer boundaries of the caverns. But they are uneven, and if you stack enough bits of scrap metal on top of each other, you can wedge them in these tiny gaps and make an entire scrap foothold. When I was bleeding out in that dark hole, I used my collected debris to make a sort of staircase to escape and find emergency supplies.\n\nI hope you never wind up in that situation, though. Maybe you could use this trick to protect you from injury in the first place? Who knows what other nasty things are in here with us. \n\nMaybe you'll catch up to me and we can share strategies. \nI hope I'll be there to meet you.",
+                "Item1": "Miałem ciężki updadek. BARDZO ciężki. Idealnie do dziury w której nie mogę sie wspinać lub kopać z moimi obrażeniami. Ale udało mi się wyjść z kawałkami metalu, i chcę innym dać znać. \n\nTe ściany jaskini! Nic co znalazłem- nawet dynamit -nie zniszczy zewnętrznej ściany tych jaskiń. Ale są nierówne, więc jeśli poukładasz wystarczająco skrawków metalu na sobie, wcisnąć w szpary i mieć punkty oparcia ze złomu. Kiedy strasznie się wykrwawiałem w tej dziurze, użyłem moje zebrane śmieci by zrobić coś w stylu schodów do ucieczki i znaleźć awaryjne zasoby.\n\n Chociaż mam nadzieję że nigdy się nie znajdziesz w takiej sytuacji. Może mógłbyś użyć tego triku do samego nie doprowadzenia do takiej sytuacji w pierwszej kolejności? Kto wie jakie obrzydliwe rzeczy są tu z nami. \n\n Może mnie kiedyś dogonisz żeby się podzielić naszymi strategiami. \n Mam nadzieję że tu będę, by ciebie spotkać.",
                 "Item2": "",
                 "Item3": "milky"
             },
             {
-                "Item1": "I'm not very strong, so I've been hoping to team up with others. We'd have a much higher chance of survival that way, but nobody I've asked is interested. Everyone is scared and some of us are dangerous. There are so many traps that it's impossible to travel in large groups. I know I'm going to die for a completely stupid reason...\n\nHumans are so cruel. I can't understand it.",
+                "Item1": "Nie jestem za bardzo silny, mam nadzieję by zgrupować się z kimś. Mielibyśmy większe szansę przeżycia w ten sposób, ale nikt kogo pytałem nie chce. Wszyscy są przerażeni, a niektórzy niebezpieczni. Jest tutaj tak wiele pułapek, że podróż w większych grupach jest niemożliwe. Wiem że umrę w jakiś głupi sposób...\n\nLudzie są tacy nienawistni. Nie jestem w stanie tego zrozumieć.",
                 "Item2": "",
                 "Item3": "milky"
             },
             {
-                "Item1": "(The note is crumpled up and crushed, as if it was meant to be thrown away.)\n<>\nmy friend they... i think they killed themselves. after another bad fall i tried fixing up their legs but they kept telling me off. they kept shooing me away like some sort of fly, telling me to leave them alone. i didnt get it. i left to grab some of the plants here to try and bandage them up but... when i came back they had another wound. one on their arm. i still remember what it looked like, it was bad, practically ripped apart. i tried to use the plants i found to fix up the new wound but they kept pushing me away. their eyes were... looked just... empty. i told them to stop and just let me help but they didnt respond. i tried to help a couple more times and theyd shove me away until they just... stopped. i remember seeing their body relax, i think thats when they stopped breathing. i cant get that image out of my head...\n<>\ndid... did i do something wrong? i swear i didnt... what did i do wrong? why did they do that? i... i didnt do anything. i dont understand, i dont want to die... i dont... i...\n<>\n...\n<>\nhaha...\n<>\nits so lonely in here.\n<>\n(You notice faint, dried tear drops and dried blood riddled among the wrinkled up note.)",
+                "Item1": "(Ta notatka jest zawinięta i zgnieciona, jakby miała być wyrzucona.)\n<>\n mój znajomy... myślę że się zabił. po kolejnym mocnym upadku starałem się opatrzyć jego nogi ale on cały czas mnie zagadywał. cały czas mnie odganiał jak jakąś muchę, mówiąc żeby zostawić go w spokoju. nie rozumiałem tego. odeszłem, by pozbierać trochę roślin i spróbować zabandażować go ale... <TMP> when i came back they had another wound. one on their arm. i still remember what it looked like, it was bad, practically ripped apart. i tried to use the plants i found to fix up the new wound but they kept pushing me away. their eyes were... looked just... empty. i told them to stop and just let me help but they didnt respond. i tried to help a couple more times and theyd shove me away until they just... stopped. i remember seeing their body relax, i think thats when they stopped breathing. i cant get that image out of my head...\n<>\ndid... did i do something wrong? i swear i didnt... what did i do wrong? why did they do that? i... i didnt do anything. i dont understand, i dont want to die... i dont... i...\n<>\n...\n<>\nhaha...\n<>\nits so lonely in here.\n<>\n(You notice faint, dried tear drops and dried blood riddled among the wrinkled up note.)",
                 "Item2": "",
                 "Item3": "experiment"
             },
